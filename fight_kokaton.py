@@ -153,6 +153,10 @@ class Score:
         self.rct.center = (100,HEIGHT - 50)
 
     def update(self, screen: pg.Surface):
+        """
+        スコアを画面に表示させる
+        引数 screen：画面Surface
+        """
         txt = self.fonto.render(f"Score:{self.count}",0,(0,0,255))
         screen.blit(txt,self.rct.center)
         
